@@ -90,7 +90,7 @@ flowchart LR
 
 ## Results
 
-![Flagsmith experiment results](assets/flagsmith-results.png)
+![Flagsmith experiment results](assets/flagsmith-results1.png)
 ![Flagsmith analysis table](assets/flagsmith-analysis.png)
 
 **As of 28 Nov 2026, 23:28 IST (Flagsmith results computed 17:58 UTC):**
