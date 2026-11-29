@@ -209,8 +209,7 @@ scripts/test-score.ts       Scoring unit tests
 
 
 ## Live Link
-
-https://first-pr-two.vercel.app/
+https://firstpr-swart.vercel.app/
 
 
 ## Built with
